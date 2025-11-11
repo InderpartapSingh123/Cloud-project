@@ -1,0 +1,3480 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GN Fabricators | Premium Uniforms & Sweaters Manufacturer</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <form action="config.php" method="POST"></form>
+    <style>
+        :root {
+            --primary: #0a2463;
+            --secondary: #e63946;
+            --accent: #f1faee;
+            --light: #a8dadc;
+            --dark: #457b9d;
+            --text: #1d3557;
+            --bg-light: #f8f9fa;
+            --gold: #d4af37;
+            --shadow: rgba(0, 0, 0, 0.1);
+            --gradient: linear-gradient(135deg, var(--primary), var(--dark));
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: var(--gradient);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .navbar-brand {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .navbar-brand i {
+            color: var(--gold);
+            font-size: 2rem;
+            margin-right: 10px;
+        }
+
+        .tagline {
+            font-size: 0.8rem;
+            color: var(--accent);
+            font-style: italic;
+            margin-top: -5px;
+        }
+
+        .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin: 0 0.5rem;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--gold) !important;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--secondary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* User Authentication Section */
+        .user-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .user-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+
+        .user-name {
+            font-weight: 600;
+            color: white;
+        }
+
+        .auth-btn {
+            background: transparent;
+            border: 1px solid white;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .auth-btn:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(10, 36, 99, 0.85), rgba(10, 36, 99, 0.85)), url('https://tse3.mm.bing.net/th/id/OIP.OSoHv69Ad6KEniz4ng19dwHaEJ?pid=Api&P=0&h=180');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 0 5%;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            animation: fadeInUp 1.2s ease;
+        }
+
+        .hero h2 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 700;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            line-height: 1.6;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(230, 57, 70, 0.3);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+            z-index: -1;
+        }
+
+        .btn:hover::before {
+            transform: translateX(0);
+        }
+
+        .btn:hover {
+            background-color: #c41e3a;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(230, 57, 70, 0.4);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid white;
+            margin-left: 15px;
+        }
+
+        .btn-outline:hover {
+            background-color: white;
+            color: var(--primary);
+        }
+
+        /* Authentication Modal */
+        .auth-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .auth-modal.active {
+            display: flex;
+        }
+
+        .auth-container {
+            background: white;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 500px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            animation: slideIn 0.4s ease;
+        }
+
+        .auth-header {
+            background: var(--gradient);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .auth-header h2 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .auth-header p {
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .close-modal:hover {
+            transform: rotate(90deg);
+        }
+
+        .auth-tabs {
+            display: flex;
+            border-bottom: 1px solid #eee;
+        }
+
+        .auth-tab {
+            flex: 1;
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--text);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .auth-tab.active {
+            color: var(--primary);
+        }
+
+        .auth-tab.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+
+        .auth-content {
+            padding: 30px;
+        }
+
+        .auth-form {
+            display: none;
+        }
+
+        .auth-form.active {
+            display: block;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--secondary);
+            box-shadow: 0 0 0 3px rgba(230, 57, 70, 0.2);
+        }
+
+        .form-row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .form-row .form-group {
+            flex: 1;
+        }
+
+        .auth-submit {
+            width: 100%;
+            padding: 12px;
+            background: var(--gradient);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .auth-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(10, 36, 99, 0.3);
+        }
+
+        .auth-switch {
+            text-align: center;
+            margin-top: 20px;
+            color: var(--text);
+        }
+
+        .auth-switch a {
+            color: var(--secondary);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .auth-switch a:hover {
+            text-decoration: underline;
+        }
+
+        .auth-divider {
+            display: flex;
+            align-items: center;
+            margin: 20px 0;
+        }
+
+        .auth-divider::before,
+        .auth-divider::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background-color: #eee;
+        }
+
+        .auth-divider span {
+            padding: 0 15px;
+            color: #999;
+            font-size: 0.9rem;
+        }
+
+        .social-login {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .social-btn {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .social-btn:hover {
+            background: var(--bg-light);
+        }
+
+        .social-btn i {
+            font-size: 1.2rem;
+        }
+
+        .social-btn.google i {
+            color: #db4437;
+        }
+
+        .social-btn.facebook i {
+            color: #3b5998;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title h2 {
+            font-size: 3rem;
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 60%;
+            height: 4px;
+            background-color: var(--secondary);
+            bottom: -10px;
+            left: 20%;
+        }
+
+        .section-title p {
+            max-width: 800px;
+            margin: 0 auto;
+            color: var(--text);
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        /* About Section */
+        .about-text h3 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1.8rem;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px var(--shadow);
+            transition: transform 0.3s ease;
+            height: 100%;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-item i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .stat-item h4 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-item p {
+            color: var(--text);
+            font-size: 1rem;
+        }
+
+        .about-image {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px var(--shadow);
+            height: 100%;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .cert-badge {
+            background: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 5px;
+            box-shadow: 0 3px 10px var(--shadow);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .cert-badge:hover {
+            transform: translateY(-3px);
+        }
+
+        .cert-badge i {
+            color: var(--gold);
+            font-size: 1.5rem;
+        }
+
+        /* Partnerships Section */
+        .partnerships {
+            background: white;
+        }
+
+        .partner-category {
+            background: var(--bg-light);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+
+        .partner-category:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .partner-header {
+            background: var(--gradient);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .partner-header h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .partner-content {
+            padding: 2rem;
+        }
+
+        .partner-list {
+            list-style: none;
+        }
+
+        .partner-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .partner-list li:last-child {
+            border-bottom: none;
+        }
+
+        .partner-list li i {
+            color: var(--secondary);
+        }
+
+        /* Products Section */
+        .products {
+            background: white;
+        }
+
+        .product-filters {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: var(--bg-light);
+            border: 1px solid #ddd;
+            padding: 0.8rem 1.5rem;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--gradient);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--secondary);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 1;
+        }
+
+        .product-image {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-info h3 {
+            font-size: 1.4rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .product-info p {
+            color: var(--text);
+            margin-bottom: 1rem;
+            line-height: 1.5;
+            font-size: 0.95rem;
+        }
+
+        .product-features {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .feature-tag {
+            background: var(--bg-light);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            color: var(--dark);
+        }
+
+        .product-price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        /* Cart Section */
+        .cart-container {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px var(--shadow);
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        .cart-items {
+            margin-bottom: 2rem;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .cart-item:last-child {
+            border-bottom: none;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-name {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .cart-item-price {
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        .cart-item-quantity {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .quantity-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s ease;
+        }
+
+        .quantity-btn:hover {
+            background: var(--dark);
+        }
+
+        .cart-summary {
+            border-top: 1px solid #eee;
+            padding-top: 1rem;
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .gst-breakdown {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .invoice-section {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #eee;
+        }
+
+        .invoice-section h4 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .invoice-details {
+            background: var(--bg-light);
+            padding: 1rem;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+        }
+
+        .invoice-details p {
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        /* Sweater Designs Section */
+        .sweater-designs {
+            background: white;
+        }
+
+        .design-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px var(--shadow);
+            transition: transform 0.3s ease;
+            height: 100%;
+        }
+
+        .design-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .design-image {
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .design-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .design-card:hover .design-image img {
+            transform: scale(1.1);
+        }
+
+        .design-info {
+            padding: 1.5rem;
+        }
+
+        .design-info h3 {
+            font-size: 1.4rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .design-info p {
+            color: var(--text);
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        .design-specs {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .spec-tag {
+            background: var(--bg-light);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            color: var(--dark);
+        }
+
+        .design-price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        /* Order Section */
+        .order {
+            background: white;
+        }
+
+        .order-info h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .order-info p {
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        .order-type {
+            background: var(--bg-light);
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            height: 100%;
+        }
+
+        .order-type.active {
+            border-color: var(--secondary);
+            background: white;
+            box-shadow: 0 5px 15px var(--shadow);
+        }
+
+        .order-type i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .order-type h4 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .order-form {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px var(--shadow);
+            display: none;
+        }
+
+        .order-form.active {
+            display: block;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .form-control, .form-select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border 0.3s ease;
+        }
+
+        .form-control:focus, .form-select:focus {
+            outline: none;
+            border-color: var(--secondary);
+            box-shadow: 0 0 0 0.25rem rgba(230, 57, 70, 0.25);
+        }
+
+        .gst-info {
+            background: var(--bg-light);
+            padding: 1rem;
+            border-radius: 5px;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .gst-info i {
+            color: var(--secondary);
+            font-size: 1.5rem;
+        }
+
+        .gst-info p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        /* Manufacturing Process Section */
+        .process {
+            background: var(--bg-light);
+        }
+
+        .process-step {
+            margin-bottom: 3rem;
+        }
+
+        .step-number {
+            font-size: 5rem;
+            font-weight: 700;
+            color: var(--primary);
+            opacity: 0.2;
+            position: absolute;
+            top: -20px;
+            left: -20px;
+        }
+
+        .step-content {
+            position: relative;
+            padding-left: 40px;
+        }
+
+        .step-content h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .step-content p {
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .step-image {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px var(--shadow);
+            height: 300px;
+        }
+
+        .step-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .step-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .step-features {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .step-feature {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            box-shadow: 0 3px 10px var(--shadow);
+        }
+
+        .step-feature i {
+            color: var(--secondary);
+        }
+
+        /* Career Section */
+        .career-info h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .career-info p {
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        .benefits {
+            margin-top: 2rem;
+        }
+
+        .benefits h4 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .benefits-list {
+            list-style: none;
+        }
+
+        .benefits-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .benefits-list li:last-child {
+            border-bottom: none;
+        }
+
+        .benefits-list li i {
+            color: var(--secondary);
+        }
+
+        .career-form {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px var(--shadow);
+            height: 100%;
+        }
+
+        /* Contact Section */
+        .contact-info h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info p {
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        .contact-details {
+            margin-top: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-item i {
+            font-size: 1.5rem;
+            color: var(--secondary);
+            width: 30px;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px var(--shadow);
+            height: 100%;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--gradient);
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-section h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 2px;
+            background-color: var(--secondary);
+            bottom: -5px;
+            left: 0;
+        }
+
+        .footer-section p,
+        .footer-section li {
+            margin-bottom: 0.8rem;
+            line-height: 1.6;
+        }
+
+        .footer-section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .footer-section ul li a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section ul li a:hover {
+            color: var(--gold);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: flex-start;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            margin-top: 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Notification */
+        .notification {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transform: translateY(100px);
+            opacity: 0;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+            z-index: 1000;
+            max-width: 300px;
+        }
+
+        .notification.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .notification.success {
+            background: #2ecc71;
+        }
+
+        .notification.error {
+            background: var(--secondary);
+        }
+
+        /* Product Details Modal */
+        .product-details-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 2001;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .product-details-modal.active {
+            display: flex;
+        }
+
+        .product-details-container {
+            background: white;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 900px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            animation: slideIn 0.4s ease;
+        }
+
+        .product-details-header {
+            background: var(--gradient);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .product-details-header h2 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        .product-details-content {
+            padding: 30px;
+        }
+
+        .product-details-row {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+
+        .product-details-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px var(--shadow);
+            height: 300px;
+        }
+
+        .product-details-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-details-info {
+            flex: 1;
+        }
+
+        .product-details-info h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .product-details-info .price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .product-details-section {
+            margin-bottom: 20px;
+        }
+
+        .product-details-section h4 {
+            font-size: 1.2rem;
+            color: var(--dark);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .product-details-section h4 i {
+            color: var(--secondary);
+        }
+
+        .product-details-section p, .product-details-section ul {
+            margin-left: 25px;
+            line-height: 1.6;
+        }
+
+        .product-details-section ul {
+            list-style-type: disc;
+        }
+
+        .product-details-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        .product-details-footer .btn {
+            margin: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .btn-outline {
+                display: block;
+                margin-left: 0;
+                margin-top: 15px;
+            }
+            
+            .form-row {
+                flex-direction: column;
+                gap: 0;
+            }
+            
+            .product-details-row {
+                flex-direction: column;
+            }
+            
+            .product-details-image {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#home">
+                    <i class="fas fa-industry"></i> GN Fabricators
+                    <div class="tagline">Premium Uniforms & Sweaters Since 2007</div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#partnerships">Partnerships</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#products">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#designs">Sweaters</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#process">Manufacturing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#careers">Careers</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#order">Order</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <div class="user-section">
+                                <!-- User info will be shown here when logged in -->
+                                <div class="user-info" id="userInfo" style="display: none;">
+                                    <div class="user-avatar" id="userAvatar">U</div>
+                                    <div class="user-name" id="userName">User</div>
+                                    <button class="auth-btn" id="logoutBtn">Logout</button>
+                                </div>
+                                <!-- Login/Register button will be shown when not logged in -->
+                                <button class="auth-btn" id="authBtn">Login / Register</button>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>GN Fabricators</h2>
+            <p>Leading Manufacturer of Premium School Uniforms, Civil Attire & Luxurious Sweaters in Ludhiana</p>
+            <a href="#products" class="btn">Explore Our Products</a>
+            <a href="#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2>About GN Fabricators</h2>
+                <p>Excellence in textile manufacturing for over three decades</p>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 about-text">
+                    <h3>Our Legacy of Excellence</h3>
+                    <p>Established in 2007, GN Fabricators has grown to become one of the most trusted names in textile manufacturing in Ludhiana. We specialize in producing high-quality school uniforms, civil attire, and premium sweaters using the finest materials and state-of-the-art technology.</p>
+                    <p>Our 50,000 sq. ft. manufacturing facility is equipped with advanced machinery from Germany and Japan, staffed by over 200 skilled craftsmen who take pride in delivering exceptional products. We serve clients across India and international markets with a commitment to quality, durability, and style.</p>
+                    <p>With an annual production capacity of over 500,000 garments, we have established ourselves as a preferred supplier for educational institutions, corporate clients, and retail markets worldwide.</p>
+                    
+                    <div class="certifications d-flex flex-wrap gap-3 mt-4">
+                        <div class="cert-badge">
+                            <i class="fas fa-certificate"></i>
+                            <span>ISO 9001:2015 Certified</span>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-award"></i>
+                            <span>OEKO-TEX® Standard 100</span>
+                        </div>
+                        <div class="cert-badge">
+                            <i class="fas fa-leaf"></i>
+                            <span>GOTS Certified Organic</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 about-image">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.CqoRRVMxOeOwv-zMwB5m6gHaEJ?pid=Api&P=0&h=180" alt="GN Fabricators Factory" class="img-fluid">
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-md-4 mb-4">
+                    <div class="stat-item">
+                        <i class="fas fa-users"></i>
+                        <h4>50+</h4>
+                        <p>Skilled Staff</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="stat-item">
+                        <i class="fas fa-building"></i>
+                        <h4>1K</h4>
+                        <p>Sq. Ft. Facility</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="stat-item">
+                        <i class="fas fa-tshirt"></i>
+                        <h4>50K+</h4>
+                        <p>Annual Capacity</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partnerships Section -->
+    <section id="partnerships" class="partnerships fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Valued Partnerships</h2>
+                <p>Collaborating with leading institutions and businesses across India</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="partner-category">
+                        <div class="partner-header">
+                            <h3>Educational Institutions</h3>
+                            <p>Premium school uniforms</p>
+                        </div>
+                        <div class="partner-content">
+                            <ul class="partner-list">
+                                <li><i class="fas fa-check-circle"></i> Delhi Public School (Ludhiana, Jalandhar, Amritsar)</li>
+                                <li><i class="fas fa-check-circle"></i> Sacred Heart Convent School</li>
+                                <li><i class="fas fa-check-circle"></i> BCM Arya Model School</li>
+                                <li><i class="fas fa-check-circle"></i> Guru Nanak Public School</li>
+                                <li><i class="fas fa-check-circle"></i> Kundan Vidya Mandir</li>
+                                <li><i class="fas fa-check-circle"></i> DAV Public School</li>
+                                <li><i class="fas fa-check-circle"></i> Spring Dale Senior School</li>
+                                <li><i class="fas fa-check-circle"></i> And 50+ other schools across Punjab</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="partner-category">
+                        <div class="partner-header">
+                            <h3>Corporate Clients</h3>
+                            <p>Professional civil attire</p>
+                        </div>
+                        <div class="partner-content">
+                            <ul class="partner-list">
+                                <li><i class="fas fa-check-circle"></i> Fortis Hospital</li>
+                                <li><i class="fas fa-check-circle"></i> Dayanand Medical College</li>
+                                <li><i class="fas fa-check-circle"></i> Hero MotoCorp</li>
+                                <li><i class="fas fa-check-circle"></i> Avon Cycles</li>
+                                <li><i class="fas fa-check-circle"></i> Oswal Woollen Mills</li>
+                                <li><i class="fas fa-check-circle"></i> Vardhman Textiles</li>
+                                <li><i class="fas fa-check-circle"></i> Trident Group</li>
+                                <li><i class="fas fa-check-circle"></i> And 30+ other corporate clients</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="partner-category">
+                        <div class="partner-header">
+                            <h3>Railway & Government</h3>
+                            <p>Specialized uniform solutions</p>
+                        </div>
+                        <div class="partner-content">
+                            <ul class="partner-list">
+                                <li><i class="fas fa-check-circle"></i> Northern Railway</li>
+                                <li><i class="fas fa-check-circle"></i> Punjab Police</li>
+                                <li><i class="fas fa-check-circle"></i> Ludhiana Municipal Corporation</li>
+                                <li><i class="fas fa-check-circle"></i> Punjab State Power Corporation</li>
+                                <li><i class="fas fa-check-circle"></i> Punjab Roadways</li>
+                                <li><i class="fas fa-check-circle"></i> Central Industrial Security Force</li>
+                                <li><i class="fas fa-check-circle"></i> Border Security Force</li>
+                                <li><i class="fas fa-check-circle"></i> And other government departments</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Premium Products</h2>
+                <p>Crafted with precision and attention to detail</p>
+            </div>
+            
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="school">School Uniforms</button>
+                <button class="filter-btn" data-filter="civil">Civil Uniforms</button>
+                <button class="filter-btn" data-filter="sweater">Sweaters</button>
+            </div>
+            
+            <div class="row g-4 products-container">
+                <!-- School Uniforms -->
+                <div class="col-md-6 col-lg-4 product-card" data-category="school" 
+                     data-yarn="65% Polyester, 35% Cotton" 
+                     data-sizes="XS, S, M, L, XL, XXL, XXXL" 
+                     data-usage="School, Daily Wear" 
+                     data-washing="Machine wash cold, Tumble dry low, Do not bleach" 
+                     data-material="Durable polyester-cotton blend with colorfast technology" 
+                     data-features="Breathable fabric, Wrinkle-resistant, Colorfast, Comfortable fit">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-image">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.QNyXivrKbJPR3EjP7h1xVAHaEm?pid=Api&P=0&h=180" alt="School Uniforms" class="img-fluid">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium School Uniforms</h3>
+                        <p>High-quality, durable school uniforms for all age groups. Made with breathable fabric for all-day comfort.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">Durable</span>
+                            <span class="feature-tag">Breathable</span>
+                            <span class="feature-tag">Colorfast</span>
+                        </div>
+                        <div class="product-price">Starting at ₹299</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="School Uniform" data-price="299">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Civil Uniforms -->
+                <div class="col-md-6 col-lg-4 product-card" data-category="civil"
+                     data-yarn="70% Polyester, 30% Viscose" 
+                     data-sizes="S, M, L, XL, XXL, XXXL" 
+                     data-usage="Corporate, Industrial, Healthcare" 
+                     data-washing="Machine wash warm, Tumble dry medium, Iron on medium heat" 
+                     data-material="Professional blend with stain-resistant finish" 
+                     data-features="Professional look, Comfortable, Stain-resistant, Easy maintenance">
+                    <div class="product-badge">Popular</div>
+                    <div class="product-image">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.etQut0StZuKptwe5DAoavQHaCk?pid=Api&P=0&h=180" alt="Civil Uniforms" class="img-fluid">
+                    </div>
+                    <div class="product-info">
+                        <h3>Professional Civil Uniforms</h3>
+                        <p>Corporate and institutional uniforms designed for comfort and professionalism. Customizable options available.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">Professional</span>
+                            <span class="feature-tag">Customizable</span>
+                            <span class="feature-tag">Comfortable</span>
+                        </div>
+                        <div class="product-price">Starting at ₹499</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="Civil Uniform" data-price="499">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sweaters -->
+                <div class="col-md-6 col-lg-4 product-card" data-category="sweater"
+                     data-yarn="100% Merino Wool" 
+                     data-sizes="XS, S, M, L, XL, XXL, XXXL" 
+                     data-usage="Winter, Cold Weather, Outdoor Activities" 
+                     data-washing="Hand wash cold, Dry flat, Do not bleach, Do not iron" 
+                     data-material="Premium merino wool with natural temperature regulation" 
+                     data-features="Warm, Soft, Breathable, Moisture-wicking, Odor-resistant">
+                    <div class="product-badge">Premium</div>
+                    <div class="product-image">
+                        <img src="https://tse4.mm.bing.net/th/id/OIP.waDCHv3tWLj-V2Lje6wCWwHaEJ?pid=Api&P=0&h=180" alt="Sweaters" class="img-fluid">
+                    </div>
+                    <div class="product-info">
+                        <h3>Luxury Woolen Sweaters</h3>
+                        <p>Warm and comfortable sweaters made with premium quality wool. Available in various styles and sizes.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">Premium Wool</span>
+                            <span class="feature-tag">Warm</span>
+                            <span class="feature-tag">Luxurious</span>
+                        </div>
+                        <div class="product-price">Starting at ₹599</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="Sweater" data-price="599">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- More Products -->
+                <div class="col-md-6 col-lg-4 product-card" data-category="school"
+                     data-yarn="100% Polyester with moisture-wicking technology" 
+                     data-sizes="XS, S, M, L, XL, XXL" 
+                     data-usage="Sports, Physical Education, Athletic Activities" 
+                     data-washing="Machine wash cold, Tumble dry low, Do not use fabric softener" 
+                     data-material="High-performance fabric with stretch technology" 
+                     data-features="Moisture-wicking, Lightweight, Quick-drying, Flexible">
+                    <div class="product-image">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.MO_eEWyfAy2-CcnD83PYtgHaE-?pid=Api&P=0&h=180" alt="Sports Uniforms" class="img-fluid">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sports Uniforms</h3>
+                        <p>High-performance sports uniforms designed for maximum comfort and durability during physical activities.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">Moisture-wicking</span>
+                            <span class="feature-tag">Lightweight</span>
+                            <span class="feature-tag">Flexible</span>
+                        </div>
+                        <div class="product-price">Starting at ₹399</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="Sports Uniform" data-price="399">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 product-card" data-category="civil"
+                     data-yarn="65% Cotton, 35% Polyester with flame-retardant treatment" 
+                     data-sizes="S, M, L, XL, XXL, XXXL" 
+                     data-usage="Industrial, Manufacturing, Construction" 
+                     data-washing="Machine wash warm, Tumble dry low, Do not bleach" 
+                     data-material="Heavy-duty fabric with reinforced stitching" 
+                     data-features="Safety-compliant, Durable, Protective, High-visibility">
+                    <div class="product-image">
+                        <img src="https://tse4.mm.bing.net/th/id/OIP.vO_gIke4BH_pXonqvUTdDgAAAA?pid=Api&P=0&h=180" alt="Industrial Uniforms" class="img-fluid">
+                    </div>
+                    <div class="product-info">
+                        <h3>Industrial Uniforms</h3>
+                        <p>Safety-compliant industrial uniforms designed for protection and comfort in demanding work environments.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">Safety-compliant</span>
+                            <span class="feature-tag">Durable</span>
+                            <span class="feature-tag">Protective</span>
+                        </div>
+                        <div class="product-price">Starting at ₹699</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="Industrial Uniform" data-price="699">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4 product-card" data-category="sweater"
+                     data-yarn="80% Merino Wool, 20% Cashmere" 
+                     data-sizes="S, M, L, XL, XXL" 
+                     data-usage="Winter, Formal Occasions, Business Casual" 
+                     data-washing="Dry clean only, Store flat" 
+                     data-material="Luxurious blend of merino wool and cashmere" 
+                     data-features="Luxurious, Soft, Warm, Lightweight, Elegant">
+                    <div class="product-badge">New</div>
+                    <div class="product-image">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.sKLVPM5Jm5KctMcp3w6EjwHaEJ?pid=Api&P=0&h=180" alt="Designer Sweaters" class="img-fluid">
+                    </div>
+                    <div class="product-info">
+                        <h3>Designer Sweaters</h3>
+                        <p>Fashion-forward designer sweaters made with premium materials. Perfect for both casual and formal occasions.</p>
+                        <div class="product-features">
+                            <span class="feature-tag">Fashionable</span>
+                            <span class="feature-tag">Premium</span>
+                            <span class="feature-tag">Versatile</span>
+                        </div>
+                        <div class="product-price">Starting at ₹899</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="Designer Sweater" data-price="899">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart Section -->
+            <div class="cart-container">
+                <h3>Your Shopping Cart</h3>
+                <div class="cart-items">
+                    <p class="empty-cart-message">Your cart is empty</p>
+                </div>
+                <div class="cart-summary">
+                    <div class="cart-total">
+                        <span>Subtotal:</span>
+                        <span class="cart-total-price">₹0</span>
+                    </div>
+                    <div class="gst-breakdown">
+                        <span>SGST (9%):</span>
+                        <span class="cart-sgst">₹0</span>
+                    </div>
+                    <div class="gst-breakdown">
+                        <span>CGST (9%):</span>
+                        <span class="cart-cgst">₹0</span>
+                    </div>
+                    <div class="cart-total">
+                        <span>Total (incl. GST):</span>
+                        <span class="cart-total-with-gst">₹0</span>
+                    </div>
+                    <button class="btn checkout-btn" disabled>Proceed to Checkout</button>
+                    
+                    <div class="invoice-section">
+                        <h4>Invoice Details</h4>
+                        <div class="invoice-details">
+                            <p><strong>Company:</strong> GN Fabricators</p>
+                            <p><strong>Address:</strong> Industrial Area, Ludhiana, Punjab, India</p>
+                            <p><strong>GSTIN:</strong> 03AAFGN1234P1Z5</p>
+                            <p><strong>PAN:</strong> AAFGN1234P</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sweater Designs Section -->
+    <section id="designs" class="sweater-designs fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2>Premium Sweater Designs</h2>
+                <p>Exquisite craftsmanship in every stitch</p>
+            </div>
+            <div class="row g-4 designs-container">
+                <!-- Design 1 -->
+                <div class="col-md-6 col-lg-4 design-card"
+                     data-yarn="100% Merino Wool" 
+                     data-sizes="S, M, L, XL, XXL" 
+                     data-usage="Winter, Formal, Business" 
+                     data-washing="Hand wash cold, Dry flat, Do not bleach" 
+                     data-material="Premium Australian merino wool" 
+                     data-features="Classic design, Warm, Soft, Breathable">
+                    <div class="design-image">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.lepX0fb7UVwLV6h8dOWj7QHaHa?pid=Api&P=0&h=180" alt="Classic V-Neck Sweater" class="img-fluid">
+                    </div>
+                    <div class="design-info">
+                        <h3>Classic V-Neck</h3>
+                        <p>Timeless V-neck design made from 100% merino wool. Perfect for formal occasions and everyday wear.</p>
+                        <div class="design-specs">
+                            <span class="spec-tag">Merino Wool</span>
+                            <span class="spec-tag">All Sizes</span>
+                            <span class="spec-tag">Machine Washable</span>
+                        </div>
+                        <div class="design-price">₹1,299</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="Classic V-Neck Sweater" data-price="1299">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Design 2 -->
+                <div class="col-md-6 col-lg-4 design-card"
+                     data-yarn="70% Merino Wool, 30% Cashmere" 
+                     data-sizes="S, M, L, XL, XXL" 
+                     data-usage="Winter, Casual, Business Casual" 
+                     data-washing="Dry clean only, Store flat" 
+                     data-material="Luxurious blend of merino wool and cashmere" 
+                     data-features="Premium, Soft, Warm, Lightweight">
+                    <div class="design-image">
+                        <img src="https://tse2.mm.bing.net/th/id/OIP.U2RCAn8Qk6QOirSrRseFkwHaHa?pid=Api&P=0&h=180" alt="Crew Neck Sweater" class="img-fluid">
+                    </div>
+                    <div class="design-info">
+                        <h3>Premium Crew Neck</h3>
+                        <p>Luxurious crew neck sweater with a comfortable fit. Made from a blend of cashmere and fine wool.</p>
+                        <div class="design-specs">
+                            <span class="spec-tag">Cashmere Blend</span>
+                            <span class="spec-tag">Ribbed Cuffs</span>
+                            <span class="spec-tag">Soft Feel</span>
+                        </div>
+                        <div class="design-price">₹1,599</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="Premium Crew Neck Sweater" data-price="1599">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Design 3 -->
+                <div class="col-md-6 col-lg-4 design-card"
+                     data-yarn="100% Lambswool" 
+                     data-sizes="S, M, L, XL, XXL" 
+                     data-usage="Winter, Cold Weather, Outdoor" 
+                     data-washing="Hand wash cold, Dry flat, Do not bleach" 
+                     data-material="Soft and warm lambswool" 
+                     data-features="Warm, Comfortable, High neck, Form fitting">
+                    <div class="design-image">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.CwAkSR032yLrSOQfgmQ-_AHaEJ?pid=Api&P=0&h=180" alt="Turtleneck Sweater" class="img-fluid">
+                    </div>
+                    <div class="design-info">
+                        <h3>Elegant Turtleneck</h3>
+                        <p>Sophisticated turtleneck design offering superior warmth and style. Ideal for cold weather.</p>
+                        <div class="design-specs">
+                            <span class="spec-tag">Lambswool</span>
+                            <span class="spec-tag">High Neck</span>
+                            <span class="spec-tag">Form Fitting</span>
+                        </div>
+                        <div class="design-price">₹1,799</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="Elegant Turtleneck Sweater" data-price="1799">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Design 4 -->
+                <div class="col-md-6 col-lg-4 design-card"
+                     data-yarn="80% Acrylic, 20% Wool" 
+                     data-sizes="S, M, L, XL, XXL" 
+                     data-usage="Winter, Casual, Layering" 
+                     data-washing="Machine wash cold, Tumble dry low, Do not bleach" 
+                     data-material="Soft acrylic wool blend" 
+                     data-features="Versatile, Button front, Two pockets, Easy care">
+                    <div class="design-image">
+                        <img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cardigan Sweater" class="img-fluid">
+                    </div>
+                    <div class="design-info">
+                        <h3>Classic Cardigan</h3>
+                        <p>Versatile cardigan with button closure. Perfect for layering and transitional weather.</p>
+                        <div class="design-specs">
+                            <span class="spec-tag">Acrylic Wool</span>
+                            <span class="spec-tag">Button Front</span>
+                            <span class="spec-tag">Two Pockets</span>
+                        </div>
+                        <div class="design-price">₹1,499</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="Classic Cardigan Sweater" data-price="1499">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Design 5 -->
+                <div class="col-md-6 col-lg-4 design-card"
+                     data-yarn="100% Wool" 
+                     data-sizes="S, M, L, XL, XXL" 
+                     data-usage="Winter, Casual, Outdoor" 
+                     data-washing="Hand wash cold, Dry flat, Do not bleach" 
+                     data-material="Chunky knit wool" 
+                     data-features="Traditional, Cable pattern, Warm, Stylish">
+                    <div class="design-image">
+                        <img src="https://tse4.mm.bing.net/th/id/OIP.aF82JuEyx_2RciWLOkSIxQHaEJ?pid=Api&P=0&h=180" alt="Cable Knit Sweater" class="img-fluid">
+                    </div>
+                    <div class="design-info">
+                        <h3>Cable Knit Design</h3>
+                        <p>Traditional cable knit pattern offering both style and warmth. A timeless addition to any wardrobe.</p>
+                        <div class="design-specs">
+                            <span class="spec-tag">Chunky Knit</span>
+                            <span class="spec-tag">Cable Pattern</span>
+                            <span class="spec-tag">Warm</span>
+                        </div>
+                        <div class="design-price">₹1,899</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="Cable Knit Sweater" data-price="1899">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Design 6 -->
+                <div class="col-md-6 col-lg-4 design-card"
+                     data-yarn="60% Cotton, 40% Acrylic" 
+                     data-sizes="S, M, L, XL, XXL" 
+                     data-usage="Winter, Casual, Weekend" 
+                     data-washing="Machine wash cold, Tumble dry low" 
+                     data-material="Soft cotton acrylic blend" 
+                     data-features="Casual, Hooded, Kangaroo pocket, Comfortable">
+                    <div class="design-image">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.fMGmd71GRLBPs5Sq_42i9QHaHa?pid=Api&P=0&h=180" alt="Hooded Sweater" class="img-fluid">
+                    </div>
+                    <div class="design-info">
+                        <h3>Hooded Pullover</h3>
+                        <p>Casual hooded sweater with kangaroo pocket. Perfect for weekend wear and outdoor activities.</p>
+                        <div class="design-specs">
+                            <span class="spec-tag">Cotton Blend</span>
+                            <span class="spec-tag">Hooded</span>
+                            <span class="spec-tag">Kangaroo Pocket</span>
+                        </div>
+                        <div class="design-price">₹1,199</div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn add-to-cart" data-product="Hooded Pullover Sweater" data-price="1199">Add to Cart</button>
+                            <button class="btn btn-outline view-details">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2>Place Your Order</h2>
+                <p>Custom orders and bulk inquiries welcome</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-5 order-info">
+                    <h3>Order Information</h3>
+                    <p>Whether you need a single piece or a bulk order, we've got you covered. Our ordering process is simple and efficient.</p>
+                    <p>For bulk orders (50+ pieces), we offer special pricing and customization options. Contact our sales team for a personalized quote.</p>
+                    <p>Standard delivery time is 7-10 working days within India. Express delivery options are available at an additional cost.</p>
+                    
+                    <div class="row g-3 order-types mt-4">
+                        <div class="col-6">
+                            <div class="order-type active" data-order-type="regular">
+                                <i class="fas fa-shopping-cart"></i>
+                                <h4>Regular Order</h4>
+                                <p>For single or small quantity orders</p>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="order-type" data-order-type="bulk">
+                                <i class="fas fa-boxes"></i>
+                                <h4>Bulk Order</h4>
+                                <p>For orders of 500+ pieces with special pricing</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="order-highlights mt-4">
+                        <h4>Order Highlights</h4>
+                        <ul class="highlight-list">
+                            <li><i class="fas fa-check-circle"></i> Custom sizing and designs available</li>
+                            <li><i class="fas fa-check-circle"></i> Special pricing for bulk orders</li>
+                            <li><i class="fas fa-check-circle"></i> Color customization as per requirements</li>
+                            <li><i class="fas fa-check-circle"></i> Logo embroidery and branding options</li>
+                            <li><i class="fas fa-check-circle"></i> Free shipping on orders above ₹10,000</li>
+                            <li><i class="fas fa-check-circle"></i> Secure payment options</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7">
+                    <!-- Regular Order Form -->
+                    <div class="order-form active" id="regular-order-form">
+                        <h3>Regular Order Form</h3>
+                        <div class="gst-info">
+                            <i class="fas fa-info-circle"></i>
+                            <p>All prices are inclusive of GST. GSTIN: 03AAFGN1234P1Z5</p>
+                        </div>
+                        <form id="regular-order-form-element">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="regular-order-name">Full Name</label>
+                                        <input type="text" class="form-control" id="regular-order-name" name="regular-order-name" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="regular-order-email">Email Address</label>
+                                        <input type="email" class="form-control" id="regular-order-email" name="regular-order-email" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="regular-order-phone">Phone Number</label>
+                                        <input type="tel" class="form-control" id="regular-order-phone" name="regular-order-phone" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="regular-order-product">Product</label>
+                                        <select class="form-select" id="regular-order-product" name="regular-order-product" required>
+                                            <option value="">Select a product</option>
+                                            <option value="school-uniform">School Uniform</option>
+                                            <option value="civil-uniform">Civil Uniform</option>
+                                            <option value="sports-uniform">Sports Uniform</option>
+                                            <option value="industrial-uniform">Industrial Uniform</option>
+                                            <option value="sweater">Sweater</option>
+                                            <option value="cardigan">Cardigan</option>
+                                            <option value="custom">Custom Design</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="regular-order-quantity">Quantity</label>
+                                        <input type="number" class="form-control" id="regular-order-quantity" name="regular-order-quantity" min="1" max="49" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="regular-order-size">Size</label>
+                                        <select class="form-select" id="regular-order-size" name="regular-order-size" required>
+                                            <option value="">Select a size</option>
+                                            <option value="xs">XS</option>
+                                            <option value="s">S</option>
+                                            <option value="m">M</option>
+                                            <option value="l">L</option>
+                                            <option value="xl">XL</option>
+                                            <option value="xxl">XXL</option>
+                                            <option value="xxxl">XXXL</option>
+                                            <option value="custom">Custom Measurement</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="regular-order-address">Delivery Address</label>
+                                <textarea class="form-control" id="regular-order-address" name="regular-order-address" rows="3" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="regular-order-color">Color Preference</label>
+                                <input type="text" class="form-control" id="regular-order-color" name="regular-order-color" placeholder="Specify color or color code">
+                            </div>
+                            <div class="form-group">
+                                <label for="regular-order-notes">Additional Notes</label>
+                                <textarea class="form-control" id="regular-order-notes" name="regular-order-notes" rows="3" placeholder="Any specific requirements or customization details"></textarea>
+                            </div>
+                            <button type="submit" class="btn">Place Order</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Bulk Order Form -->
+                    <div class="order-form" id="bulk-order-form">
+                        <h3>Bulk Order Form</h3>
+                        <div class="gst-info">
+                            <i class="fas fa-info-circle"></i>
+                            <p>Special pricing for bulk orders. GSTIN: 03AAFGN1234P1Z5</p>
+                        </div>
+                        <form id="bulk-order-form-element">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="bulk-order-company">Company/Organization Name</label>
+                                        <input type="text" class="form-control" id="bulk-order-company" name="bulk-order-company" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="bulk-order-name">Contact Person</label>
+                                        <input type="text" class="form-control" id="bulk-order-name" name="bulk-order-name" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="bulk-order-email">Email Address</label>
+                                        <input type="email" class="form-control" id="bulk-order-email" name="bulk-order-email" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="bulk-order-phone">Phone Number</label>
+                                        <input type="tel" class="form-control" id="bulk-order-phone" name="bulk-order-phone" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="bulk-order-product">Product</label>
+                                        <select class="form-select" id="bulk-order-product" name="bulk-order-product" required>
+                                            <option value="">Select a product</option>
+                                            <option value="school-uniform">School Uniform</option>
+                                            <option value="civil-uniform">Civil Uniform</option>
+                                            <option value="sports-uniform">Sports Uniform</option>
+                                            <option value="industrial-uniform">Industrial Uniform</option>
+                                            <option value="sweater">Sweater</option>
+                                            <option value="cardigan">Cardigan</option>
+                                            <option value="custom">Custom Design</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="bulk-order-quantity">Quantity (Minimum 500 pieces)</label>
+                                        <input type="number" class="form-control" id="bulk-order-quantity" name="bulk-order-quantity" min="50" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="bulk-order-address">Delivery Address</label>
+                                <textarea class="form-control" id="bulk-order-address" name="bulk-order-address" rows="3" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="bulk-order-sizes">Size Distribution</label>
+                                <textarea class="form-control" id="bulk-order-sizes" name="bulk-order-sizes" rows="2" placeholder="e.g., XS: 10, S: 20, M: 30, L: 25, XL: 15, XXL: 5" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="bulk-order-color">Color Preference</label>
+                                <input type="text" class="form-control" id="bulk-order-color" name="bulk-order-color" placeholder="Specify color or color code">
+                            </div>
+                            <div class="form-group">
+                                <label for="bulk-order-branding">Branding Requirements</label>
+                                <textarea class="form-control" id="bulk-order-branding" name="bulk-order-branding" rows="3" placeholder="Logo embroidery, printing requirements, etc."></textarea>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="bulk-order-delivery">Preferred Delivery Date</label>
+                                        <input type="date" class="form-control" id="bulk-order-delivery" name="bulk-order-delivery" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="bulk-order-budget">Budget Range (Optional)</label>
+                                        <input type="text" class="form-control" id="bulk-order-budget" name="bulk-order-budget" placeholder="e.g., ₹50,000 - ₹1,00,000">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="bulk-order-notes">Additional Notes</label>
+                                <textarea class="form-control" id="bulk-order-notes" name="bulk-order-notes" rows="3" placeholder="Any specific requirements or customization details"></textarea>
+                            </div>
+                            <button type="submit" class="btn">Request Bulk Quote</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manufacturing Process Section -->
+    <section id="process" class="process fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Manufacturing Process</h2>
+                <p>State-of-the-art technology and skilled craftsmanship</p>
+            </div>
+            
+            <div class="process-step">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="step-content">
+                            <div class="step-number">1</div>
+                            <h3>Material Sourcing</h3>
+                            <p>We source the finest raw materials from trusted suppliers worldwide. Our wool comes from premium farms in Australia and New Zealand, while cotton is sourced from the best regions in India.</p>
+                            <div class="step-features">
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Premium Australian Merino Wool</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>100% Organic Cotton Options</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>OEKO-TEX® Certified Materials</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="step-image">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.yU6HwJp16nsv-aQuLb9TrwHaE8?pid=Api&P=0&h=180" alt="Material Sourcing" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="process-step">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 order-lg-2">
+                        <div class="step-content">
+                            <div class="step-number">2</div>
+                            <h3>Knitting</h3>
+                            <p>Our advanced knitting machines from Germany and Japan transform raw yarn into high-quality fabric. We use both circular and flat knitting technology to create diverse fabric textures and patterns.</p>
+                            <div class="step-features">
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Stoll CMS 822 HP Knitting Machines</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Shima Seiki WholeGarment® Technology</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Computerized Pattern Design</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-lg-1">
+                        <div class="step-image">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.HFaGnNtorxaMm-ad9u56rAHaFj?pid=Api&P=0&h=180" alt="Knitting Process" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="process-step">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="step-content">
+                            <div class="step-number">3</div>
+                            <h3>Dyeing & Finishing</h3>
+                            <p>Our eco-friendly dyeing process ensures vibrant, long-lasting colors while minimizing environmental impact. We use advanced finishing techniques to enhance fabric properties.</p>
+                            <div class="step-features">
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Eco-Friendly Dyes</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Water Recycling System</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Anti-Pilling & Shrink-Resistant Treatment</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="step-image">
+                            <img src="https://tse1.mm.bing.net/th/id/OIP.eqxgSJJptXIrOgRiuRyi0wHaEJ?pid=Api&P=0&h=180" alt="Dyeing Process" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="process-step">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 order-lg-2">
+                        <div class="step-content">
+                            <div class="step-number">4</div>
+                            <h3>Cutting & Stitching</h3>
+                            <p>Precision cutting and expert stitching transform fabric into finished garments. Our skilled craftsmen use advanced sewing machines to ensure durability and perfect finish.</p>
+                            <div class="step-features">
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Automated Cutting Systems</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Juki Industrial Sewing Machines</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Reinforced Stress Points</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-lg-1">
+                        <div class="step-image">
+                            <img src="https://tse2.mm.bing.net/th/id/OIP.DuVBuvD3DgGqOfIIELS9cQHaEK?pid=Api&P=0&h=180" alt="Cutting & Stitching" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="process-step">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="step-content">
+                            <div class="step-number">5</div>
+                            <h3>Quality Control</h3>
+                            <p>Every garment undergoes rigorous quality checks at multiple stages. Our QC team ensures that only flawless products reach our customers.</p>
+                            <div class="step-features">
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Multi-Stage Inspection</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Dimensional Stability Testing</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Color Fastness Testing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="step-image">
+                            <img src="https://tse4.mm.bing.net/th/id/OIP.Nb9deYoWAGTWI_UsbwsfxwHaEJ?pid=Api&P=0&h=180" alt="Quality Control" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="process-step">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 order-lg-2">
+                        <div class="step-content">
+                            <div class="step-number">6</div>
+                            <h3>Packing & Dispatch</h3>
+                            <p>Final products are carefully packed with attention to detail. We use sustainable packaging materials and efficient logistics to ensure timely delivery.</p>
+                            <div class="step-features">
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Eco-Friendly Packaging</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Barcoded Inventory Management</span>
+                                </div>
+                                <div class="step-feature">
+                                    <i class="fas fa-check"></i>
+                                    <span>Nationwide & International Shipping</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-lg-1">
+                        <div class="step-image">
+                            <img src="https://tse1.mm.bing.net/th/id/OIP.4TOXjebM055tq7cKQzInWQHaEo?pid=Api&P=0&h=180" alt="Packing & Dispatch" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Section -->
+    <section id="careers" class="careers fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2>Careers at GN Fabricators</h2>
+                <p>Join our team of skilled professionals</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 career-info">
+                    <h3>Work With Us</h3>
+                    <p>GN Fabricators is always looking for talented individuals to join our team. We offer competitive salaries, a positive work environment, and opportunities for growth.</p>
+                    <p>Current openings include machine operators, quality inspectors, designers, and administrative staff. Experience in the textile industry is preferred but not required for all positions.</p>
+                    <p>Fill out the application form below to be considered for current and future openings.</p>
+                    
+                    <div class="benefits">
+                        <h4>Employee Benefits</h4>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check-circle"></i> Competitive salary packages above industry standards</li>
+                            <li><i class="fas fa-check-circle"></i> Comprehensive health insurance for employees and dependents</li>
+                            <li><i class="fas fa-check-circle"></i> Provident fund and gratuity benefits</li>
+                            <li><i class="fas fa-check-circle"></i> Performance-based bonuses and incentives</li>
+                            <li><i class="fas fa-check-circle"></i> On-the-job training and skill development programs</li>
+                            <li><i class="fas fa-check-circle"></i> Career advancement opportunities based on merit</li>
+                            <li><i class="fas fa-check-circle"></i> Safe and healthy working environment</li>
+                            <li><i class="fas fa-check-circle"></i> Employee welfare programs and celebrations</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="career-form">
+                        <h3>Job Application Form</h3>
+                        <form id="job-application-form">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" class="form-control" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="father-name">Father's Name</label>
+                                <input type="text" class="form-control" id="father-name" name="father-name" required>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="dob">Date of Birth</label>
+                                        <input type="date" class="form-control" id="dob" name="dob" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="experience">Work Experience (in years)</label>
+                                        <input type="number" class="form-control" id="experience" name="experience" min="0" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="skills">Skills</label>
+                                <textarea class="form-control" id="skills" name="skills" rows="3" placeholder="Describe your relevant skills and expertise" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="position">Position Applied For</label>
+                                <select class="form-select" id="position" name="position" required>
+                                    <option value="">Select a position</option>
+                                    <option value="machine-operator">Machine Operator</option>
+                                    <option value="quality-inspector">Quality Inspector</option>
+                                    <option value="designer">Designer</option>
+                                    <option value="tailor">Tailor</option>
+                                    <option value="supervisor">Production Supervisor</option>
+                                    <option value="administrative">Administrative Staff</option>
+                                    <option value="sales">Sales Executive</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="documents">Upload Documents (Resume/CV)</label>
+                                <input type="file" class="form-control" id="documents" name="documents" accept=".pdf,.doc,.docx" required>
+                            </div>
+                            <button type="submit" class="btn">Submit Application</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact fade-in">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with us for any inquiries or to schedule a factory visit</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-5 contact-info">
+                    <h3>Visit Our Factory</h3>
+                    <p>We welcome clients and partners to visit our state-of-the-art manufacturing facility in Ludhiana. Schedule a tour to see our production process and quality standards firsthand.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Registered Office</h4>
+                                <p>GN Fabricators, Industrial Area, Phase-II, Ludhiana, Punjab, India - 141010</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 98765 43210</p>
+                                <p>+91 161 1234567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@gnfabricators.com</p>
+                                <p>exports@gnfabricators.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Monday - Saturday: 9:00 AM - 10:00 PM</p>
+                                <p>Sunday: Half day</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="contact-form">
+                        <h3>Send Us a Message</h3>
+                        <form id="contact-form">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="contact-name">Your Name</label>
+                                        <input type="text" class="form-control" id="contact-name" name="contact-name" required>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="contact-email">Email Address</label>
+                                        <input type="email" class="form-control" id="contact-email" name="contact-email" required>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-subject">Subject</label>
+                                <input type="text" class="form-control" id="contact-subject" name="contact-subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">Message</label>
+                                <textarea class="form-control" id="contact-message" name="contact-message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Authentication Modal -->
+    <div class="auth-modal" id="authModal">
+        <div class="auth-container">
+            <div class="auth-header">
+                <h2>Welcome to GN Fabricators</h2>
+                <p>Please login or register to continue</p>
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            
+            <div class="auth-tabs">
+                <div class="auth-tab active" id="loginTab">Login</div>
+                <div class="auth-tab" id="registerTab">Register</div>
+            </div>
+            
+            <div class="auth-content">
+                <!-- Login Form -->
+                <form class="auth-form active" id="loginForm">
+                    <div class="form-group">
+                        <label for="loginUsername">Username</label>
+                        <input type="text" class="form-control" id="loginUsername" placeholder="Enter your username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" class="form-control" id="loginPassword" placeholder="Enter your password" required>
+                    </div>
+                    <button type="submit" class="auth-submit">Login</button>
+                    <div class="auth-switch">
+                        Don't have an account? <a href="#" id="switchToRegister">Register here</a>
+                    </div>
+                </form>
+                
+                <!-- Register Form -->
+                <form class="auth-form" id="registerForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" class="form-control" id="firstName" placeholder="First name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" class="form-control" id="lastName" placeholder="Last name" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email ID</label>
+                        <input type="email" class="form-control" id="email" placeholder="Email address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Contact No</label>
+                        <input type="tel" class="form-control" id="phone" placeholder="Phone number" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="dob">Date of Birth</label>
+                            <input type="date" class="form-control" id="dob" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <input type="text" class="form-control" id="location" placeholder="City, State" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="username">Username</label>
+                            <input type="text" class="form-control" id="username" placeholder="Choose a username" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" class="form-control" id="password" placeholder="Create a password" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm your password" required>
+                    </div>
+                    <button type="submit" class="auth-submit">Register</button>
+                    <div class="auth-switch">
+                        Already have an account? <a href="#" id="switchToLogin">Login here</a>
+                    </div>
+                </form>
+                
+                <div class="auth-divider">
+                    <span>OR</span>
+                </div>
+                
+                <div class="social-login">
+                    <button class="social-btn google">
+                        <i class="fab fa-google"></i> Continue with Google
+                    </button>
+                    <button class="social-btn facebook">
+                        <i class="fab fa-facebook-f"></i> Continue with Facebook
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div class="product-details-modal" id="productDetailsModal">
+        <div class="product-details-container">
+            <div class="product-details-header">
+                <h2>Product Details</h2>
+                <button class="close-modal" id="closeProductModal">&times;</button>
+            </div>
+            <div class="product-details-content">
+                <div class="product-details-row">
+                    <div class="product-details-image">
+                        <img id="productDetailImage" src="" alt="Product Image">
+                    </div>
+                    <div class="product-details-info">
+                        <h3 id="productDetailName">Product Name</h3>
+                        <div class="price" id="productDetailPrice">₹0</div>
+                        
+                        <div class="product-details-section">
+                            <h4><i class="fas fa-tag"></i> Material Composition</h4>
+                            <p id="productDetailYarn">Yarn information</p>
+                        </div>
+                        
+                        <div class="product-details-section">
+                            <h4><i class="fas fa-ruler"></i> Available Sizes</h4>
+                            <p id="productDetailSizes">Size information</p>
+                        </div>
+                        
+                        <div class="product-details-section">
+                            <h4><i class="fas fa-snowflake"></i> Usage</h4>
+                            <p id="productDetailUsage">Usage information</p>
+                        </div>
+                        
+                        <div class="product-details-section">
+                            <h4><i class="fas fa-tint"></i> Washing Instructions</h4>
+                            <p id="productDetailWashing">Washing instructions</p>
+                        </div>
+                        
+                        <div class="product-details-section">
+                            <h4><i class="fas fa-info-circle"></i> Material Details</h4>
+                            <p id="productDetailMaterial">Material details</p>
+                        </div>
+                        
+                        <div class="product-details-section">
+                            <h4><i class="fas fa-star"></i> Key Features</h4>
+                            <ul id="productDetailFeatures">
+                                <li>Feature 1</li>
+                                <li>Feature 2</li>
+                                <li>Feature 3</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-details-footer">
+                    <button class="btn btn-outline" id="closeProductDetailsBtn">Close</button>
+                    <button class="btn add-to-cart-modal" id="addToCartFromModal">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 footer-section">
+                    <h3>GN Fabricators</h3>
+                    <p>Premium manufacturer of school uniforms, civil attire, and sweaters in Ludhiana since 2007. We combine traditional craftsmanship with modern technology to deliver exceptional quality.</p>
+                    <div class="social-links">
+                        <a href="https://r.search.yahoo.com/_ylt=Awr1TmIej95oGwIAz9q7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1760625694/RO=10/RU=https%3a%2f%2fwww.facebook.com%2f/RK=2/RS=MjS.UONntoz4W_O7zcN14IW58kw-"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://r.search.yahoo.com/_ylt=Awr1TmJXj95oGwIAj7u7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1760625752/RO=10/RU=https%3a%2f%2ftwitter.com%2f%3flang%3den-in/RK=2/RS=EBIh6vzmjeP9l_h1_SAozwizJBg-"><i class="fab fa-twitter"></i></a>
+                        <a href="https://r.search.yahoo.com/_ylt=AwrKC1Nvj95oAwIA1zK7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1760625775/RO=10/RU=https%3a%2f%2fwww.instagram.com%2f/RK=2/RS=NYOsF.Nl3PNUs9n2AoNYw5BQtZ0-"><i class="fab fa-instagram"></i></a>
+                        <a href="https://r.search.yahoo.com/_ylt=AwrKF0SJj95oAwIAf5S7HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1760625801/RO=10/RU=https%3a%2f%2fin.linkedin.com%2f/RK=2/RS=NpDU8058KnmSEhoAzZDXSf7o0Vo-"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://r.search.yahoo.com/_ylt=AwrKEsafj95oHAIAD327HAx.;_ylu=Y29sbwNzZzMEcG9zAzEEdnRpZAMEc2VjA3Ny/RV=2/RE=1760625824/RO=10/RU=https%3a%2f%2fwww.youtube.com%2f%3fgl%3dIN/RK=2/RS=6xjvx98d7PFgiyhl6vnXhqXC_kk-"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#designs">Sweater Designs</a></li>
+                        <li><a href="#process">Manufacturing</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#order">Order</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 footer-section">
+                    <h3>Our Products</h3>
+                    <ul>
+                        <li><a href="#">School Uniforms</a></li>
+                        <li><a href="#">Civil Uniforms</a></li>
+                        <li><a href="#">Sports Uniforms</a></li>
+                        <li><a href="#">Industrial Uniforms</a></li>
+                        <li><a href="#">Sweaters</a></li>
+                        <li><a href="#">Cardigans</a></li>
+                        <li><a href="#">Custom Designs</a></li>
+                        <li><a href="#">Bulk Orders</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Industrial Area, Phase-II, Ludhiana, Punjab, India - 141010</p>
+                    <p><i class="fas fa-phone-alt"></i> +91 98765 43210</p>
+                    <p><i class="fas fa-envelope"></i> info@gnfabricators.com</p>
+                    <p><i class="fas fa-globe"></i> www.gnfabricators.com</p>
+                    <p><i class="fas fa-certificate"></i> GSTIN: 03AAFGN1234P1Z5</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 GN Fabricators. All Rights Reserved. | Designed with <i class="fas fa-heart" style="color: var(--secondary);"></i> by GN Fabricators Team</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification -->
+    <div class="notification" id="notification"></div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Product Filter
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const productCards = document.querySelectorAll('.product-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Update active button
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                const filter = button.getAttribute('data-filter');
+                
+                // Filter products
+                productCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // User Authentication System
+        document.addEventListener('DOMContentLoaded', function() {
+            // DOM Elements
+            const authBtn = document.getElementById('authBtn');
+            const authModal = document.getElementById('authModal');
+            const closeModal = document.getElementById('closeModal');
+            const loginTab = document.getElementById('loginTab');
+            const registerTab = document.getElementById('registerTab');
+            const loginForm = document.getElementById('loginForm');
+            const registerForm = document.getElementById('registerForm');
+            const switchToRegister = document.getElementById('switchToRegister');
+            const switchToLogin = document.getElementById('switchToLogin');
+            const userInfo = document.getElementById('userInfo');
+            const userName = document.getElementById('userName');
+            const userAvatar = document.getElementById('userAvatar');
+            const logoutBtn = document.getElementById('logoutBtn');
+            const notification = document.getElementById('notification');
+            
+            // Product Details Modal Elements
+            const productDetailsModal = document.getElementById('productDetailsModal');
+            const closeProductModal = document.getElementById('closeProductModal');
+            const closeProductDetailsBtn = document.getElementById('closeProductDetailsBtn');
+            const addToCartFromModal = document.getElementById('addToCartFromModal');
+            const productDetailImage = document.getElementById('productDetailImage');
+            const productDetailName = document.getElementById('productDetailName');
+            const productDetailPrice = document.getElementById('productDetailPrice');
+            const productDetailYarn = document.getElementById('productDetailYarn');
+            const productDetailSizes = document.getElementById('productDetailSizes');
+            const productDetailUsage = document.getElementById('productDetailUsage');
+            const productDetailWashing = document.getElementById('productDetailWashing');
+            const productDetailMaterial = document.getElementById('productDetailMaterial');
+            const productDetailFeatures = document.getElementById('productDetailFeatures');
+            
+            // Check if user is logged in
+            checkLoginStatus();
+            
+            // Event Listeners
+            authBtn.addEventListener('click', openAuthModal);
+            closeModal.addEventListener('click', closeAuthModalFunc);
+            loginTab.addEventListener('click', () => switchTab('login'));
+            registerTab.addEventListener('click', () => switchTab('register'));
+            switchToRegister.addEventListener('click', (e) => {
+                e.preventDefault();
+                switchTab('register');
+            });
+            switchToLogin.addEventListener('click', (e) => {
+                e.preventDefault();
+                switchTab('login');
+            });
+            loginForm.addEventListener('submit', handleLogin);
+            registerForm.addEventListener('submit', handleRegister);
+            logoutBtn.addEventListener('click', handleLogout);
+            
+            // Product Details Modal Event Listeners
+            closeProductModal.addEventListener('click', closeProductDetailsModalFunc);
+            closeProductDetailsBtn.addEventListener('click', closeProductDetailsModalFunc);
+            addToCartFromModal.addEventListener('click', handleAddToCartFromModal);
+            
+            // Close modal when clicking outside
+            window.addEventListener('click', (e) => {
+                if (e.target === authModal) {
+                    closeAuthModalFunc();
+                }
+                if (e.target === productDetailsModal) {
+                    closeProductDetailsModalFunc();
+                }
+            });
+            
+            // Functions
+            function openAuthModal() {
+                authModal.classList.add('active');
+            }
+            
+            function closeAuthModalFunc() {
+                authModal.classList.remove('active');
+            }
+            
+            function switchTab(tab) {
+                if (tab === 'login') {
+                    loginTab.classList.add('active');
+                    registerTab.classList.remove('active');
+                    loginForm.classList.add('active');
+                    registerForm.classList.remove('active');
+                } else {
+                    registerTab.classList.add('active');
+                    loginTab.classList.remove('active');
+                    registerForm.classList.add('active');
+                    loginForm.classList.remove('active');
+                }
+            }
+            
+            function handleLogin(e) {
+                e.preventDefault();
+                
+                const username = document.getElementById('loginUsername').value;
+                const password = document.getElementById('loginPassword').value;
+                
+                // Get users from localStorage
+                const users = JSON.parse(localStorage.getItem('users')) || [];
+                
+                // Find user with matching credentials
+                const user = users.find(u => u.username === username && u.password === password);
+                
+                if (user) {
+                    // Save user session
+                    localStorage.setItem('currentUser', JSON.stringify(user));
+                    
+                    // Update UI
+                    updateUserUI(user);
+                    
+                    // Close modal
+                    closeAuthModalFunc();
+                    
+                    // Show notification
+                    showNotification('Login successful! Welcome back, ' + user.firstName, 'success');
+                    
+                    // Reset form
+                    loginForm.reset();
+                } else {
+                    showNotification('Invalid username or password', 'error');
+                }
+            }
+            
+            function handleRegister(e) {
+                e.preventDefault();
+                
+                const firstName = document.getElementById('firstName').value;
+                const lastName = document.getElementById('lastName').value;
+                const email = document.getElementById('email').value;
+                const phone = document.getElementById('phone').value;
+                const dob = document.getElementById('dob').value;
+                const location = document.getElementById('location').value;
+                const username = document.getElementById('username').value;
+                const password = document.getElementById('password').value;
+                const confirmPassword = document.getElementById('confirmPassword').value;
+                
+                // Validate passwords match
+                if (password !== confirmPassword) {
+                    showNotification('Passwords do not match', 'error');
+                    return;
+                }
+                
+                // Get users from localStorage
+                const users = JSON.parse(localStorage.getItem('users')) || [];
+                
+                // Check if username already exists
+                if (users.some(u => u.username === username)) {
+                    showNotification('Username already exists', 'error');
+                    return;
+                }
+                
+                // Check if email already exists
+                if (users.some(u => u.email === email)) {
+                    showNotification('Email already registered', 'error');
+                    return;
+                }
+                
+                // Create new user
+                const newUser = {
+                    firstName,
+                    lastName,
+                    email,
+                    phone,
+                    dob,
+                    location,
+                    username,
+                    password
+                };
+                
+                // Add user to localStorage
+                users.push(newUser);
+                localStorage.setItem('users', JSON.stringify(users));
+                
+                // Save user session
+                localStorage.setItem('currentUser', JSON.stringify(newUser));
+                
+                // Update UI
+                updateUserUI(newUser);
+                
+                // Close modal
+                closeAuthModalFunc();
+                
+                // Show notification
+                showNotification('Registration successful! Welcome, ' + firstName, 'success');
+                
+                // Reset form
+                registerForm.reset();
+            }
+            
+            function handleLogout() {
+                // Clear user session
+                localStorage.removeItem('currentUser');
+                
+                // Update UI
+                authBtn.style.display = 'block';
+                userInfo.style.display = 'none';
+                
+                // Show notification
+                showNotification('You have been logged out', 'success');
+            }
+            
+            function checkLoginStatus() {
+                const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+                
+                if (currentUser) {
+                    updateUserUI(currentUser);
+                }
+            }
+            
+            function updateUserUI(user) {
+                // Update header
+                authBtn.style.display = 'none';
+                userInfo.style.display = 'flex';
+                userName.textContent = user.firstName;
+                userAvatar.textContent = user.firstName.charAt(0).toUpperCase();
+                
+                // Pre-fill order form if user is logged in
+                if (document.getElementById('regular-order-name')) {
+                    document.getElementById('regular-order-name').value = user.firstName + ' ' + user.lastName;
+                    document.getElementById('regular-order-email').value = user.email;
+                    document.getElementById('regular-order-phone').value = user.phone;
+                }
+            }
+            
+            function showNotification(message, type) {
+                notification.textContent = message;
+                notification.className = `notification ${type}`;
+                notification.classList.add('show');
+                
+                setTimeout(() => {
+                    notification.classList.remove('show');
+                }, 3000);
+            }
+            
+            // Shopping Cart Functionality
+            let cart = [];
+            const cartItems = document.querySelector('.cart-items');
+            const cartTotalPrice = document.querySelector('.cart-total-price');
+            const cartSGST = document.querySelector('.cart-sgst');
+            const cartCGST = document.querySelector('.cart-cgst');
+            const cartTotalWithGST = document.querySelector('.cart-total-with-gst');
+            const emptyCartMessage = document.querySelector('.empty-cart-message');
+            const checkoutBtn = document.querySelector('.checkout-btn');
+            
+            // Add to cart buttons
+            const addToCartButtons = document.querySelectorAll('.add-to-cart');
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Check if user is logged in
+                    const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+                    
+                    if (!currentUser) {
+                        showNotification('Please login to add items to cart', 'error');
+                        openAuthModal();
+                        return;
+                    }
+                    
+                    const product = button.getAttribute('data-product');
+                    const price = parseInt(button.getAttribute('data-price'));
+                    
+                    // Check if product is already in cart
+                    const existingItem = cart.find(item => item.name === product);
+                    
+                    if (existingItem) {
+                        existingItem.quantity += 1;
+                    } else {
+                        cart.push({
+                            name: product,
+                            price: price,
+                            quantity: 1
+                        });
+                    }
+                    
+                    updateCart();
+                    showNotification(`${product} added to cart!`, 'success');
+                });
+            });
+            
+            // Update cart display
+            function updateCart() {
+                if (cart.length === 0) {
+                    cartItems.innerHTML = '<p class="empty-cart-message">Your cart is empty</p>';
+                    cartTotalPrice.textContent = '₹0';
+                    cartSGST.textContent = '₹0';
+                    cartCGST.textContent = '₹0';
+                    cartTotalWithGST.textContent = '₹0';
+                    checkoutBtn.disabled = true;
+                } else {
+                    cartItems.innerHTML = '';
+                    let subtotal = 0;
+                    
+                    cart.forEach((item, index) => {
+                        const cartItem = document.createElement('div');
+                        cartItem.className = 'cart-item';
+                        cartItem.innerHTML = `
+                            <div class="cart-item-info">
+                                <div class="cart-item-name">${item.name}</div>
+                                <div class="cart-item-price">₹${item.price} × ${item.quantity}</div>
+                            </div>
+                            <div class="cart-item-quantity">
+                                <button class="quantity-btn decrease-quantity" data-index="${index}">-</button>
+                                <span>${item.quantity}</span>
+                                <button class="quantity-btn increase-quantity" data-index="${index}">+</button>
+                                <button class="quantity-btn remove-item" data-index="${index}"><i class="fas fa-trash"></i></button>
+                            </div>
+                        `;
+                        cartItems.appendChild(cartItem);
+                        
+                        subtotal += item.price * item.quantity;
+                    });
+                    
+                    // Calculate GST
+                    const sgst = subtotal * 0.09;
+                    const cgst = subtotal * 0.09;
+                    const total = subtotal + sgst + cgst;
+                    
+                    cartTotalPrice.textContent = `₹${subtotal}`;
+                    cartSGST.textContent = `₹${sgst.toFixed(2)}`;
+                    cartCGST.textContent = `₹${cgst.toFixed(2)}`;
+                    cartTotalWithGST.textContent = `₹${total.toFixed(2)}`;
+                    checkoutBtn.disabled = false;
+                    
+                    // Add event listeners to quantity buttons
+                    document.querySelectorAll('.decrease-quantity').forEach(button => {
+                        button.addEventListener('click', () => {
+                            const index = parseInt(button.getAttribute('data-index'));
+                            if (cart[index].quantity > 1) {
+                                cart[index].quantity -= 1;
+                            } else {
+                                cart.splice(index, 1);
+                            }
+                            updateCart();
+                        });
+                    });
+                    
+                    document.querySelectorAll('.increase-quantity').forEach(button => {
+                        button.addEventListener('click', () => {
+                            const index = parseInt(button.getAttribute('data-index'));
+                            cart[index].quantity += 1;
+                            updateCart();
+                        });
+                    });
+                    
+                    document.querySelectorAll('.remove-item').forEach(button => {
+                        button.addEventListener('click', () => {
+                            const index = parseInt(button.getAttribute('data-index'));
+                            const removedItem = cart[index].name;
+                            cart.splice(index, 1);
+                            updateCart();
+                            showNotification(`${removedItem} removed from cart`, 'success');
+                        });
+                    });
+                }
+            }
+            
+            // Checkout button
+            checkoutBtn.addEventListener('click', () => {
+                if (cart.length > 0) {
+                    // Scroll to order form
+                    document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+                    
+                    // Pre-fill order form with cart items
+                    const orderProduct = document.getElementById('regular-order-product');
+                    const orderQuantity = document.getElementById('regular-order-quantity');
+                    
+                    if (cart.length === 1) {
+                        // Convert product name to form value
+                        let productValue = cart[0].name.toLowerCase().replace(/\s+/g, '-');
+                        if (productValue.includes('sweater')) {
+                            productValue = 'sweater';
+                        } else if (productValue.includes('uniform')) {
+                            productValue = productValue.replace('-uniform', '-uniform');
+                        }
+                        
+                        orderProduct.value = productValue;
+                        orderQuantity.value = cart[0].quantity;
+                    }
+                    
+                    showNotification('Please fill in your details to complete the order', 'success');
+                }
+            });
+            
+            // Order Type Selection
+            const orderTypes = document.querySelectorAll('.order-type');
+            const orderForms = document.querySelectorAll('.order-form');
+
+            orderTypes.forEach(orderType => {
+                orderType.addEventListener('click', () => {
+                    // Update active order type
+                    orderTypes.forEach(type => type.classList.remove('active'));
+                    orderType.classList.add('active');
+                    
+                    // Show corresponding form
+                    const orderTypeValue = orderType.getAttribute('data-order-type');
+                    orderForms.forEach(form => {
+                        form.classList.remove('active');
+                        if (form.id === `${orderTypeValue}-order-form`) {
+                            form.classList.add('active');
+                        }
+                    });
+                });
+            });
+            
+            // View Details buttons
+            const viewDetailsButtons = document.querySelectorAll('.view-details');
+            viewDetailsButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const productCard = button.closest('.product-card, .design-card');
+                    const productName = productCard.querySelector('h3').textContent;
+                    const productImage = productCard.querySelector('img').src;
+                    const productPrice = productCard.querySelector('.product-price, .design-price').textContent;
+                    
+                    // Get product details from data attributes
+                    const yarn = productCard.getAttribute('data-yarn') || 'Information not available';
+                    const sizes = productCard.getAttribute('data-sizes') || 'Information not available';
+                    const usage = productCard.getAttribute('data-usage') || 'Information not available';
+                    const washing = productCard.getAttribute('data-washing') || 'Information not available';
+                    const material = productCard.getAttribute('data-material') || 'Information not available';
+                    const features = productCard.getAttribute('data-features') || 'Information not available';
+                    
+                    // Populate modal with product details
+                    productDetailImage.src = productImage;
+                    productDetailName.textContent = productName;
+                    productDetailPrice.textContent = productPrice;
+                    productDetailYarn.textContent = yarn;
+                    productDetailSizes.textContent = sizes;
+                    productDetailUsage.textContent = usage;
+                    productDetailWashing.textContent = washing;
+                    productDetailMaterial.textContent = material;
+                    
+                    // Populate features list
+                    productDetailFeatures.innerHTML = '';
+                    const featuresArray = features.split(', ');
+                    featuresArray.forEach(feature => {
+                        const li = document.createElement('li');
+                        li.textContent = feature;
+                        productDetailFeatures.appendChild(li);
+                    });
+                    
+                    // Set data for add to cart button
+                    addToCartFromModal.setAttribute('data-product', productName);
+                    addToCartFromModal.setAttribute('data-price', productPrice.replace('₹', '').replace('Starting at ', ''));
+                    
+                    // Show modal
+                    productDetailsModal.classList.add('active');
+                });
+            });
+            
+            // Product Details Modal Functions
+            function closeProductDetailsModalFunc() {
+                productDetailsModal.classList.remove('active');
+            }
+            
+            function handleAddToCartFromModal() {
+                // Check if user is logged in
+                const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+                
+                if (!currentUser) {
+                    showNotification('Please login to add items to cart', 'error');
+                    closeProductDetailsModalFunc();
+                    openAuthModal();
+                    return;
+                }
+                
+                const product = addToCartFromModal.getAttribute('data-product');
+                const price = parseInt(addToCartFromModal.getAttribute('data-price'));
+                
+                // Check if product is already in cart
+                const existingItem = cart.find(item => item.name === product);
+                
+                if (existingItem) {
+                    existingItem.quantity += 1;
+                } else {
+                    cart.push({
+                        name: product,
+                        price: price,
+                        quantity: 1
+                    });
+                }
+                
+                updateCart();
+                closeProductDetailsModalFunc();
+                showNotification(`${product} added to cart!`, 'success');
+            }
+            
+            // Form submissions
+            document.getElementById('job-application-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                showNotification('Your application has been submitted successfully! We will contact you soon.', 'success');
+                this.reset();
+            });
+
+            document.getElementById('regular-order-form-element').addEventListener('submit', function(e) {
+                e.preventDefault();
+                showNotification('Your order has been placed successfully! You will receive a confirmation email shortly.', 'success');
+                this.reset();
+                cart = [];
+                updateCart();
+            });
+
+            document.getElementById('bulk-order-form-element').addEventListener('submit', function(e) {
+                e.preventDefault();
+                showNotification('Your bulk order request has been submitted successfully! Our sales team will contact you with a personalized quote.', 'success');
+                this.reset();
+            });
+
+            document.getElementById('contact-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                showNotification('Your message has been sent successfully! We will get back to you soon.', 'success');
+                this.reset();
+            });
+            
+            // Fade in animation on scroll
+            const fadeElements = document.querySelectorAll('.fade-in');
+
+            const fadeInOnScroll = () => {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.classList.add('active');
+                    }
+                });
+            };
+
+            window.addEventListener('scroll', fadeInOnScroll);
+            fadeInOnScroll(); // Run once on page load
+
+            // Header scroll effect
+            window.addEventListener('scroll', () => {
+                const header = document.querySelector('header');
+                if (window.scrollY > 100) {
+                    header.style.padding = '0.5rem 0';
+                    header.style.backgroundColor = 'rgba(10, 36, 99, 0.95)';
+                } else {
+                    header.style.padding = '1rem 0';
+                    header.style.backgroundColor = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html> 
